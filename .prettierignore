@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+next-env.d.ts
+package-lock.json
+
+# Third-party generated skill content
+.opencode/skills/
+
+# Local-only agent integrations and Impeccable live state
+.agents/
+.claude/
+.codex/
+.gemini/
+.hermes/
+.pi/
+.impeccable/live/

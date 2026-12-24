@@ -4,47 +4,47 @@ This document defines the visual, interaction, responsive, accessibility, and ed
 
 ## Source Authority
 
-| Document | Authority |
-|---|---|
-| `PRODUCT.md` | Product identity, audience, visual direction, and no-invention principles. |
+| Document             | Authority                                                                           |
+| -------------------- | ----------------------------------------------------------------------------------- |
+| `PRODUCT.md`         | Product identity, audience, visual direction, and no-invention principles.          |
 | `PORTFOLIO_BRIEF.md` | Scope, functional requirements, project/blog requirements, and acceptance criteria. |
-| `CONTENT.md` | Content source of truth, content status labels, and publication eligibility. |
-| `AGENTS.md` | Framework-specific working instructions. |
-| `DESIGN.md` | Visual, interaction, responsive, accessibility, and component conventions. |
+| `CONTENT.md`         | Content source of truth, content status labels, and publication eligibility.        |
+| `AGENTS.md`          | Framework-specific working instructions.                                            |
+| `DESIGN.md`          | Visual, interaction, responsive, accessibility, and component conventions.          |
 
 When documents appear to differ: content accuracy and required scope follow `PORTFOLIO_BRIEF.md` and `CONTENT.md`; approved task-specific values in this document govern design tokens. Open conflicts and content blockers are recorded in Section 14.
 
 ## At a Glance
 
-| Aspect | Canonical decision |
-|---|---|
-| Concept | **Engineering Folio** — an art-directed engineering publication, not a card-grid portfolio. |
-| Ground | Pure white `#FFFFFF` throughout; strict monochrome palette only. |
-| Type | **Anybody Variable** display, **Public Sans Variable** body/UI, **Geist Mono** metadata, code, and folios. |
-| Grid | 12 columns desktop, 8 tablet, 4 mobile; asymmetric editorial compositions; 1440px content cap. |
-| Routes | `/`, `/work/[slug]`, `/writing`, `/writing/[slug]`, styled 404. |
-| Homepage | Hero → About → Skills → Education → Experience → Selected Work → Engineering Philosophy → Writing → Video Résumé → Contact → Footer. |
-| Navigation | Sticky white masthead + full-screen **Index** contents overlay on all screen sizes. |
-| Motion | 120–240ms ink-only transitions with natural ease-out; reduced-motion respected. |
-| Media | Grayscale portrait/screenshots/posters; natural-color video playback only; no fabricated media. |
-| Publication | Only verified content renders; drafts, placeholders, invented metrics, and unfinished required modules stay unpublished. |
-| Scope | Design documentation only. This file creates no components, code, routes, or dependencies. |
+| Aspect      | Canonical decision                                                                                                                   |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Concept     | **Engineering Folio** — an art-directed engineering publication, not a card-grid portfolio.                                          |
+| Ground      | Pure white `#FFFFFF` throughout; strict monochrome palette only.                                                                     |
+| Type        | **Anybody Variable** display, **Public Sans Variable** body/UI, **Geist Mono** metadata, code, and folios.                           |
+| Grid        | 12 columns desktop, 8 tablet, 4 mobile; asymmetric editorial compositions; 1440px content cap.                                       |
+| Routes      | `/`, `/work/[slug]`, `/writing`, `/writing/[slug]`, styled 404.                                                                      |
+| Homepage    | Hero → About → Skills → Education → Experience → Selected Work → Engineering Philosophy → Writing → Video Résumé → Contact → Footer. |
+| Navigation  | Sticky white masthead + full-screen **Index** contents overlay on all screen sizes.                                                  |
+| Motion      | 120–240ms ink-only transitions with natural ease-out; reduced-motion respected.                                                      |
+| Media       | Grayscale portrait/screenshots/posters; natural-color video playback only; no fabricated media.                                      |
+| Publication | Only verified content renders; drafts, placeholders, invented metrics, and unfinished required modules stay unpublished.             |
+| Scope       | Design documentation only. This file creates no components, code, routes, or dependencies.                                           |
 
 **Section folio map**
 
-| Order | Folio | Homepage section | Anchor | Availability |
-|---|---|---|---|---|
-| 1 | `01 / Profile` | Hero | `#top` | Required |
-| 2 | `02 / About` | About | `#about` | Required; approved copy needed |
-| 3 | `03 / Technical Skills` | Technical Skills | `#skills` | Required; verified categories only |
-| 4 | `04 / Education` | Education | `#education` | Required; exact verified wording only |
-| 5 | `05 / Experience` | Experience | `#experience` | Required; verified experience only |
-| 6 | `06 / Selected Work` | Selected Work | `#work` | Required; at least two complete projects |
-| 7 | `07 / Engineering Philosophy` | Engineering Philosophy | `#philosophy` | Required; approved copy needed |
-| 8 | `08 / Writing` | Writing | `#writing` | Conditional: only when two verified stories exist |
-| 9 | `09 / Video Résumé` | Video Résumé | `#video` | Conditional: only when the real video exists |
-| 10 | `10 / Contact` | Contact | `#contact` | Required; verified channels only |
-| — | — | Footer | — | Required |
+| Order | Folio                         | Homepage section       | Anchor        | Availability                                      |
+| ----- | ----------------------------- | ---------------------- | ------------- | ------------------------------------------------- |
+| 1     | `01 / Profile`                | Hero                   | `#top`        | Required                                          |
+| 2     | `02 / About`                  | About                  | `#about`      | Required; approved copy needed                    |
+| 3     | `03 / Technical Skills`       | Technical Skills       | `#skills`     | Required; verified categories only                |
+| 4     | `04 / Education`              | Education              | `#education`  | Required; exact verified wording only             |
+| 5     | `05 / Experience`             | Experience             | `#experience` | Required; verified experience only                |
+| 6     | `06 / Selected Work`          | Selected Work          | `#work`       | Required; at least two complete projects          |
+| 7     | `07 / Engineering Philosophy` | Engineering Philosophy | `#philosophy` | Required; approved copy needed                    |
+| 8     | `08 / Writing`                | Writing                | `#writing`    | Conditional: only when two verified stories exist |
+| 9     | `09 / Video Résumé`           | Video Résumé           | `#video`      | Conditional: only when the real video exists      |
+| 10    | `10 / Contact`                | Contact                | `#contact`    | Required; verified channels only                  |
+| —     | —                             | Footer                 | —             | Required                                          |
 
 ## 1. Design Identity
 
@@ -75,11 +75,11 @@ When documents appear to differ: content accuracy and required scope follow `POR
 
 ### Typefaces
 
-| Role | Family | Loading | Usage |
-|---|---|---|---|
-| Display | **Anybody Variable** | `next/font/google`, variable, Latin subset, exposed as `--font-display`, self-hosted at build | Hero name, section headings, project/article/entry titles, philosophy statement, wordmark, education institution, experience role title, typographic plates, 404 numeral. |
-| Reading and UI | **Public Sans Variable** | `next/font/google`, variable, Latin subset, exposed as `--font-sans`, self-hosted at build | Body copy, article prose, introductions, decks, buttons, navigation, subheadings, form-free UI labels. |
-| Technical | **Geist Mono** | `next/font/google`, variable, Latin subset, exposed as `--font-mono`, self-hosted at build | Folio labels, metadata, captions, read time, code and inline code, small technical indices. |
+| Role           | Family                   | Loading                                                                                       | Usage                                                                                                                                                                     |
+| -------------- | ------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Display        | **Anybody Variable**     | `next/font/google`, variable, Latin subset, exposed as `--font-display`, self-hosted at build | Hero name, section headings, project/article/entry titles, philosophy statement, wordmark, education institution, experience role title, typographic plates, 404 numeral. |
+| Reading and UI | **Public Sans Variable** | `next/font/google`, variable, Latin subset, exposed as `--font-sans`, self-hosted at build    | Body copy, article prose, introductions, decks, buttons, navigation, subheadings, form-free UI labels.                                                                    |
+| Technical      | **Geist Mono**           | `next/font/google`, variable, Latin subset, exposed as `--font-mono`, self-hosted at build    | Folio labels, metadata, captions, read time, code and inline code, small technical indices.                                                                               |
 
 - Use only these three families. Do not add webfonts, icon fonts, or display alternatives.
 - Load variable fonts with `font-display: swap` and generated fallback metrics to limit layout shift. Do not use render-blocking external `<link>` font tags.
@@ -87,11 +87,11 @@ When documents appear to differ: content accuracy and required scope follow `POR
 
 ### Typographic roles
 
-| Role | Family and variation | Weight | Tracking | Line height | Notes |
-|---|---|---|---|---|---|
-| Display | Anybody, width 78–90 | 500–800 | −0.035em to −0.025em | 0.86–1.18 | Tight leading; `text-wrap: balance`; short titles wrap cleanly. |
-| Reading and UI | Public Sans | 400–600 | −0.01em to 0 | 1.28–1.7 | Left-aligned; never justified; `text-wrap: pretty` on paragraphs. |
-| Technical | Geist Mono | 400–500 | 0–0.09em | 1.3–1.65 | Uppercase only for short labels (12px, 0.09em); never for sentences or headings. |
+| Role           | Family and variation | Weight  | Tracking             | Line height | Notes                                                                            |
+| -------------- | -------------------- | ------- | -------------------- | ----------- | -------------------------------------------------------------------------------- |
+| Display        | Anybody, width 78–90 | 500–800 | −0.035em to −0.025em | 0.86–1.18   | Tight leading; `text-wrap: balance`; short titles wrap cleanly.                  |
+| Reading and UI | Public Sans          | 400–600 | −0.01em to 0         | 1.28–1.7    | Left-aligned; never justified; `text-wrap: pretty` on paragraphs.                |
+| Technical      | Geist Mono           | 400–500 | 0–0.09em             | 1.3–1.65    | Uppercase only for short labels (12px, 0.09em); never for sentences or headings. |
 
 - Uppercase is reserved for short mono labels and never applied to headings or body copy.
 - Italics are reserved for article emphasis and quotations.
@@ -100,21 +100,21 @@ When documents appear to differ: content accuracy and required scope follow `POR
 
 ### Responsive type scale
 
-| Token | Family / variation | Size | Line height | Weight / tracking | Application |
-|---|---|---|---|---|---|
-| `--text-hero` | Anybody, wdth 78 | `clamp(3.5rem, 11.5vw, 10.5rem)` | 0.86 | 800, −0.035em | Homepage name `Shahadat` / `Himel`. |
-| `--text-display` | Anybody, wdth 84 | `clamp(2.5rem, 5.5vw, 5rem)` | 0.94 | 750, −0.03em | Homepage section headings, detail-page H1 titles, article H1, 404 numeral context. |
-| `--text-statement` | Anybody, wdth 86 | `clamp(2.125rem, 3.6vw, 3.5rem)` | 1.18 | 500, −0.02em | Approved Engineering Philosophy statement. |
-| `--text-title` | Anybody, wdth 90 | `clamp(1.75rem, 3vw, 2.75rem)` | 1.02 | 700, −0.025em | Project card titles, article preview titles, major entry titles. |
-| `--text-lead` | Public Sans | `clamp(1.35rem, 2.2vw, 2.125rem)` | 1.28 | 500, −0.01em | Section decks, project detail deck, article standfirst. |
-| `--text-hero-intro` | Public Sans | `clamp(1.25rem, 1.4vw, 1.375rem)` | 1.5 | 400 | Hero introduction copy; max 46ch. |
-| `--text-subhead` | Public Sans | `clamp(1.25rem, 1vw + 0.8rem, 1.375rem)` | 1.3 | 600 | Subheadings and H3s outside article prose. |
-| `--text-body` | Public Sans | `clamp(1.0625rem, 1rem + 0.25vw, 1.125rem)` | 1.6 | 400 | Standard body copy, ledgers, descriptions. |
-| `--text-article` | Public Sans | `1.1875rem` (19px) | 1.7 | 400 | Article prose. |
-| `--text-ui` | Public Sans | `0.875rem` (14px) | 1.3 | 500–600 | Navigation, button labels, functional UI. |
-| `--text-label` | Geist Mono | `0.75rem` (12px) | 1.3 | 500, uppercase, 0.09em | Folios, section labels, short technical labels. |
-| `--text-caption` | Geist Mono or Public Sans | `0.8125rem` (13px) | 1.5 | 400 | Captions, metadata, read time, figure labels. |
-| `--text-code` | Geist Mono | `0.875rem` (14px) | 1.65 | 400 | Code blocks and inline code. |
+| Token               | Family / variation        | Size                                        | Line height | Weight / tracking      | Application                                                                        |
+| ------------------- | ------------------------- | ------------------------------------------- | ----------- | ---------------------- | ---------------------------------------------------------------------------------- |
+| `--text-hero`       | Anybody, wdth 78          | `clamp(3.5rem, 11.5vw, 10.5rem)`            | 0.86        | 800, −0.035em          | Homepage name `Shahadat` / `Himel`.                                                |
+| `--text-display`    | Anybody, wdth 84          | `clamp(2.5rem, 5.5vw, 5rem)`                | 0.94        | 750, −0.03em           | Homepage section headings, detail-page H1 titles, article H1, 404 numeral context. |
+| `--text-statement`  | Anybody, wdth 86          | `clamp(2.125rem, 3.6vw, 3.5rem)`            | 1.18        | 500, −0.02em           | Approved Engineering Philosophy statement.                                         |
+| `--text-title`      | Anybody, wdth 90          | `clamp(1.75rem, 3vw, 2.75rem)`              | 1.02        | 700, −0.025em          | Project card titles, article preview titles, major entry titles.                   |
+| `--text-lead`       | Public Sans               | `clamp(1.35rem, 2.2vw, 2.125rem)`           | 1.28        | 500, −0.01em           | Section decks, project detail deck, article standfirst.                            |
+| `--text-hero-intro` | Public Sans               | `clamp(1.25rem, 1.4vw, 1.375rem)`           | 1.5         | 400                    | Hero introduction copy; max 46ch.                                                  |
+| `--text-subhead`    | Public Sans               | `clamp(1.25rem, 1vw + 0.8rem, 1.375rem)`    | 1.3         | 600                    | Subheadings and H3s outside article prose.                                         |
+| `--text-body`       | Public Sans               | `clamp(1.0625rem, 1rem + 0.25vw, 1.125rem)` | 1.6         | 400                    | Standard body copy, ledgers, descriptions.                                         |
+| `--text-article`    | Public Sans               | `1.1875rem` (19px)                          | 1.7         | 400                    | Article prose.                                                                     |
+| `--text-ui`         | Public Sans               | `0.875rem` (14px)                           | 1.3         | 500–600                | Navigation, button labels, functional UI.                                          |
+| `--text-label`      | Geist Mono                | `0.75rem` (12px)                            | 1.3         | 500, uppercase, 0.09em | Folios, section labels, short technical labels.                                    |
+| `--text-caption`    | Geist Mono or Public Sans | `0.8125rem` (13px)                          | 1.5         | 400                    | Captions, metadata, read time, figure labels.                                      |
+| `--text-code`       | Geist Mono                | `0.875rem` (14px)                           | 1.65        | 400                    | Code blocks and inline code.                                                       |
 
 ### Measures and wrapping
 
@@ -131,30 +131,30 @@ When documents appear to differ: content accuracy and required scope follow `POR
 
 The Task 5.2 approved values are the foundation. Derived neutrals are limited to interaction/inverse aliases and remain strictly monochrome.
 
-| Token | Value | Role | Usage constraints |
-|---|---|---|---|
-| `--color-paper` | `#FFFFFF` | Mandatory page, section, surface, and inverse-text ground. | The page ground from top to bottom. |
-| `--color-ink` | `#111111` | Primary text, display headings, body copy, primary buttons, section rules, focus ring. | 18.88:1 on `#FFFFFF`. |
-| `--color-ink-secondary` | `#666666` | Secondary copy, essential labels, captions, metadata, inactive navigation. | 5.74:1 on `#FFFFFF`; minimum for essential normal-size text. |
-| `--color-ink-muted` | `#888888` | Muted display numerals or large non-essential text only. | 3.54:1 on `#FFFFFF`; fails AA for normal text. Never use for essential normal-size copy, labels, or metadata. 3.25:1 on `#F5F5F5`. |
-| `--color-rule` | `#E5E5E5` | Hairline borders, ledger row separators, quiet dividers. | 1.26:1 on `#FFFFFF`; decorative separation only. Never the sole boundary or state indicator of an interactive control. |
-| `--color-surface-subtle` | `#F5F5F5` | Subtle interaction background, code blocks, quiet panels, image-loading ground. | 17.32:1 with `#111111` text and 5.27:1 with `#666666` text. |
-| `--color-ink-inverse` | `#FFFFFF` | Text and icons on ink fields, primary buttons, and typographic plates. | Derived neutral alias of `--color-paper`. 18.88:1 on `#111111`. |
-| `--color-ink-hover` | `#333333` | Hover ground for filled primary buttons. | Derived neutral charcoal. 12.63:1 with white text. |
-| `--color-focus` | `#111111` | Default focus outline on light grounds. | Alias of `--color-ink`; also white on ink surfaces. |
+| Token                    | Value     | Role                                                                                   | Usage constraints                                                                                                                  |
+| ------------------------ | --------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `--color-paper`          | `#FFFFFF` | Mandatory page, section, surface, and inverse-text ground.                             | The page ground from top to bottom.                                                                                                |
+| `--color-ink`            | `#111111` | Primary text, display headings, body copy, primary buttons, section rules, focus ring. | 18.88:1 on `#FFFFFF`.                                                                                                              |
+| `--color-ink-secondary`  | `#666666` | Secondary copy, essential labels, captions, metadata, inactive navigation.             | 5.74:1 on `#FFFFFF`; minimum for essential normal-size text.                                                                       |
+| `--color-ink-muted`      | `#888888` | Muted display numerals or large non-essential text only.                               | 3.54:1 on `#FFFFFF`; fails AA for normal text. Never use for essential normal-size copy, labels, or metadata. 3.25:1 on `#F5F5F5`. |
+| `--color-rule`           | `#E5E5E5` | Hairline borders, ledger row separators, quiet dividers.                               | 1.26:1 on `#FFFFFF`; decorative separation only. Never the sole boundary or state indicator of an interactive control.             |
+| `--color-surface-subtle` | `#F5F5F5` | Subtle interaction background, code blocks, quiet panels, image-loading ground.        | 17.32:1 with `#111111` text and 5.27:1 with `#666666` text.                                                                        |
+| `--color-ink-inverse`    | `#FFFFFF` | Text and icons on ink fields, primary buttons, and typographic plates.                 | Derived neutral alias of `--color-paper`. 18.88:1 on `#111111`.                                                                    |
+| `--color-ink-hover`      | `#333333` | Hover ground for filled primary buttons.                                               | Derived neutral charcoal. 12.63:1 with white text.                                                                                 |
+| `--color-focus`          | `#111111` | Default focus outline on light grounds.                                                | Alias of `--color-ink`; also white on ink surfaces.                                                                                |
 
 ### Contrast verification
 
-| Pair | Ratio | Permitted use |
-|---|---|---|
-| `#111111` on `#FFFFFF` | 18.88:1 | All primary text and UI; AA/AAA. |
-| `#666666` on `#FFFFFF` | 5.74:1 | Secondary and essential small text; AA. |
-| `#888888` on `#FFFFFF` | 3.54:1 | Large text only (≥24px regular or ≥18.66px bold); never essential normal text. |
-| `#111111` on `#F5F5F5` | 17.32:1 | Primary text on subtle surfaces; AA/AAA. |
-| `#666666` on `#F5F5F5` | 5.27:1 | Secondary text on subtle surfaces; AA. |
-| `#FFFFFF` on `#111111` | 18.88:1 | Inverse text, primary buttons, plates; AA/AAA. |
-| `#FFFFFF` on `#333333` | 12.63:1 | Hovered primary button; AA/AAA. |
-| `#E5E5E5` on `#FFFFFF` | 1.26:1 | Hairline rules only; never meaningful text or control boundary. |
+| Pair                   | Ratio   | Permitted use                                                                  |
+| ---------------------- | ------- | ------------------------------------------------------------------------------ |
+| `#111111` on `#FFFFFF` | 18.88:1 | All primary text and UI; AA/AAA.                                               |
+| `#666666` on `#FFFFFF` | 5.74:1  | Secondary and essential small text; AA.                                        |
+| `#888888` on `#FFFFFF` | 3.54:1  | Large text only (≥24px regular or ≥18.66px bold); never essential normal text. |
+| `#111111` on `#F5F5F5` | 17.32:1 | Primary text on subtle surfaces; AA/AAA.                                       |
+| `#666666` on `#F5F5F5` | 5.27:1  | Secondary text on subtle surfaces; AA.                                         |
+| `#FFFFFF` on `#111111` | 18.88:1 | Inverse text, primary buttons, plates; AA/AAA.                                 |
+| `#FFFFFF` on `#333333` | 12.63:1 | Hovered primary button; AA/AAA.                                                |
+| `#E5E5E5` on `#FFFFFF` | 1.26:1  | Hairline rules only; never meaningful text or control boundary.                |
 
 ### Color rules
 
@@ -170,15 +170,15 @@ The Task 5.2 approved values are the foundation. Derived neutrals are limited to
 
 ### Container and editorial grid
 
-| Property | Decision |
-|---|---|
-| Maximum content width | **1440px** including outer gutters; centered on wider screens. |
-| Horizontal page padding | `clamp(20px, 4.2vw, 64px)` on both sides. |
-| Desktop grid (≥1024px) | **12 columns**, `repeat(12, minmax(0, 1fr))`, **24px** gap. |
-| Tablet grid (768–1023px) | **8 columns**, **20px** gap, roughly 32px outer margin at 768px. |
-| Mobile grid (<768px) | **4 columns**, **16px** gap, 20px page padding. |
-| Reading measure | Standard copy 62–68ch; intro 42–48ch; article prose 68ch maximum. |
-| Wide-screen rule | Above 1440px, extra width becomes outer margin. Never enlarge type or stretch the grid to fill the screen. |
+| Property                 | Decision                                                                                                   |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Maximum content width    | **1440px** including outer gutters; centered on wider screens.                                             |
+| Horizontal page padding  | `clamp(20px, 4.2vw, 64px)` on both sides.                                                                  |
+| Desktop grid (≥1024px)   | **12 columns**, `repeat(12, minmax(0, 1fr))`, **24px** gap.                                                |
+| Tablet grid (768–1023px) | **8 columns**, **20px** gap, roughly 32px outer margin at 768px.                                           |
+| Mobile grid (<768px)     | **4 columns**, **16px** gap, 20px page padding.                                                            |
+| Reading measure          | Standard copy 62–68ch; intro 42–48ch; article prose 68ch maximum.                                          |
+| Wide-screen rule         | Above 1440px, extra width becomes outer margin. Never enlarge type or stretch the grid to fill the screen. |
 
 - The 12-column grid at 1440px yields roughly 1312px of live content width after outer padding and gutters.
 - Use CSS Grid for editorial compositions. Full-bleed plates may span the container; text never exceeds readable measures just because the grid is wider.
@@ -187,16 +187,16 @@ The Task 5.2 approved values are the foundation. Derived neutrals are limited to
 
 **Spacing scale:** `4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 80 · 96 · 128 · 160px`.
 
-| Element | Spacing decision |
-|---|---|
-| Section vertical padding (heavy sections) | 128–160px desktop; 96–128px tablet; 80–96px small mobile. |
-| Quiet sections (Education) | 72–96px desktop; 56–72px mobile. |
-| Section top rule | 1px `#111111` at the start of every content section. |
-| Section header spacing | More space above the heading than below; 32–48px between heading row and content. |
-| Ledger row padding | 16px vertical desktop, 14px mobile; interactive rows at least 44px tall. |
-| Paragraph spacing | 1em–1.25em within body copy. |
-| Column gutters | Grid gap values above; vertical spacing between stacked blocks from the spacing scale only. |
-| Hairlines | 1px; never doubled or used decoratively. |
+| Element                                   | Spacing decision                                                                            |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Section vertical padding (heavy sections) | 128–160px desktop; 96–128px tablet; 80–96px small mobile.                                   |
+| Quiet sections (Education)                | 72–96px desktop; 56–72px mobile.                                                            |
+| Section top rule                          | 1px `#111111` at the start of every content section.                                        |
+| Section header spacing                    | More space above the heading than below; 32–48px between heading row and content.           |
+| Ledger row padding                        | 16px vertical desktop, 14px mobile; interactive rows at least 44px tall.                    |
+| Paragraph spacing                         | 1em–1.25em within body copy.                                                                |
+| Column gutters                            | Grid gap values above; vertical spacing between stacked blocks from the spacing scale only. |
+| Hairlines                                 | 1px; never doubled or used decoratively.                                                    |
 
 ### Asymmetric composition patterns
 
@@ -216,14 +216,14 @@ The Task 5.2 approved values are the foundation. Derived neutrals are limited to
 
 ### Breakpoints and responsive grid
 
-| Name | Minimum width | Range | Grid | Primary composition |
-|---|---|---|---|---|
-| Small mobile | 320px | 320–479px | 4 columns, 16px gap, 20px side padding | Single-column editorial stack; compact masthead. |
-| `sm` — Large mobile | 480px | 480–767px | 4 columns, 16px gap | Same structure as small mobile with refined spacing and type. |
-| `md` — Tablet | 768px | 768–1023px | 8 columns, 20px gap, ~32px side padding | Condensed splits; Index-only navigation; stacked project spreads. |
-| `lg` — Laptop | 1024px | 1024–1279px | 12 columns, 24px gap, fluid page padding | Full inline desktop nav; full-width compositions with tighter offsets. |
-| `xl` — Desktop | 1280px | 1280–1439px | 12 columns, 24px gap | Full asymmetric layouts and hero portrait. |
-| `2xl` — Wide desktop | 1440px | ≥1440px | 12 columns within 1440px cap | Extra viewport width becomes outer margin only. |
+| Name                 | Minimum width | Range       | Grid                                     | Primary composition                                                    |
+| -------------------- | ------------- | ----------- | ---------------------------------------- | ---------------------------------------------------------------------- |
+| Small mobile         | 320px         | 320–479px   | 4 columns, 16px gap, 20px side padding   | Single-column editorial stack; compact masthead.                       |
+| `sm` — Large mobile  | 480px         | 480–767px   | 4 columns, 16px gap                      | Same structure as small mobile with refined spacing and type.          |
+| `md` — Tablet        | 768px         | 768–1023px  | 8 columns, 20px gap, ~32px side padding  | Condensed splits; Index-only navigation; stacked project spreads.      |
+| `lg` — Laptop        | 1024px        | 1024–1279px | 12 columns, 24px gap, fluid page padding | Full inline desktop nav; full-width compositions with tighter offsets. |
+| `xl` — Desktop       | 1280px        | 1280–1439px | 12 columns, 24px gap                     | Full asymmetric layouts and hero portrait.                             |
+| `2xl` — Wide desktop | 1440px        | ≥1440px     | 12 columns within 1440px cap             | Extra viewport width becomes outer margin only.                        |
 
 Proposed Tailwind v4 breakpoint tokens: `--breakpoint-sm: 30rem` (480px), `--breakpoint-md: 48rem` (768px), `--breakpoint-lg: 64rem` (1024px), `--breakpoint-xl: 80rem` (1280px), `--breakpoint-2xl: 90rem` (1440px). The `md`/`lg`/`xl` values match the canonical brief; `sm` and `2xl` are restrained proposals for the mobile and wide-desktop bands.
 
@@ -231,18 +231,18 @@ Proposed Tailwind v4 breakpoint tokens: `--breakpoint-sm: 30rem` (480px), `--bre
 
 ### Sticky editorial masthead
 
-| Property | Decision |
-|---|---|
-| Height | 64px desktop (≥1024px); 56px mobile/tablet. |
-| Surface | Solid `#FFFFFF`, 1px bottom rule (`#E5E5E5`), sticky to top. No blur, translucency, or shadow. |
-| Left | Text wordmark `Shahadat Himel` linking to home / top (`/` or `#top`); Anybody 700, ~17px, tracking −0.02em, `#111111`. |
+| Property                            | Decision                                                                                                                                                                                                                                 |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Height                              | 64px desktop (≥1024px); 56px mobile/tablet.                                                                                                                                                                                              |
+| Surface                             | Solid `#FFFFFF`, 1px bottom rule (`#E5E5E5`), sticky to top. No blur, translucency, or shadow.                                                                                                                                           |
+| Left                                | Text wordmark `Shahadat Himel` linking to home / top (`/` or `#top`); Anybody 700, ~17px, tracking −0.02em, `#111111`.                                                                                                                   |
 | Desktop inline navigation (≥1024px) | `About`, `Skills`, `Experience`, `Work`, `Writing`, `Contact` in that order. 14px Public Sans 500, `#666666` at rest, `#111111` on hover/active. Education, Engineering Philosophy, and Video Résumé are reached from the Index overlay. |
-| Right cluster | `Index` button + `Résumé ↗` view action. Below 1024px, only the wordmark and `Index` remain. |
-| Résumé action | Appears only when the final verified résumé PDF exists in the repository; opens in a new tab. No disabled or placeholder action. |
-| Active state | Persistent 1px `#111111` underline, weight 600, and `aria-current="location"`. Active state is never color-only. |
-| Section links from internal pages | Resolve to `/#about`, `/#skills`, `/#work`, etc. Detail page back links use `← Selected Work` → `/#work` and `← Writing` → `/writing`. |
-| Current-section tracking | Progressive enhancement via a small client component; content and links work without JavaScript. |
-| Touch targets | Every nav/header control is at least 44×44px. |
+| Right cluster                       | `Index` button + `Résumé ↗` view action. Below 1024px, only the wordmark and `Index` remain.                                                                                                                                             |
+| Résumé action                       | Appears only when the final verified résumé PDF exists in the repository; opens in a new tab. No disabled or placeholder action.                                                                                                         |
+| Active state                        | Persistent 1px `#111111` underline, weight 600, and `aria-current="location"`. Active state is never color-only.                                                                                                                         |
+| Section links from internal pages   | Resolve to `/#about`, `/#skills`, `/#work`, etc. Detail page back links use `← Selected Work` → `/#work` and `← Writing` → `/writing`.                                                                                                   |
+| Current-section tracking            | Progressive enhancement via a small client component; content and links work without JavaScript.                                                                                                                                         |
+| Touch targets                       | Every nav/header control is at least 44×44px.                                                                                                                                                                                            |
 
 - The writing nav link appears only when Writing is live (two verified stories exist). Footer and Index links follow the same availability gate.
 - On internal pages, Work or Writing receives the active treatment according to the route.
@@ -372,12 +372,12 @@ Projects form an asymmetric engineering case-study system. The homepage Selected
 
 ### Canonical order and layout rotation
 
-| Folio | Project | Homepage layout variant | Route |
-|---|---|---|---|
-| `01` | OpenCode Efficient Agent | Layout A — Lead 7/5 | `/work/opencode-efficient-agent` |
-| `02` | Remove Console Log | Layout B — Reversed 5/7 with offset | `/work/remove-console-log` |
-| `03` | Web Dev Extension Pack | Layout C — Masthead 6/6 | `/work/web-dev-extension-pack` |
-| `04` | dev-xcg | Layout A — Lead 7/5 | `/work/dev-xcg` |
+| Folio | Project                  | Homepage layout variant             | Route                            |
+| ----- | ------------------------ | ----------------------------------- | -------------------------------- |
+| `01`  | OpenCode Efficient Agent | Layout A — Lead 7/5                 | `/work/opencode-efficient-agent` |
+| `02`  | Remove Console Log       | Layout B — Reversed 5/7 with offset | `/work/remove-console-log`       |
+| `03`  | Web Dev Extension Pack   | Layout C — Masthead 6/6             | `/work/web-dev-extension-pack`   |
+| `04`  | dev-xcg                  | Layout A — Lead 7/5                 | `/work/dev-xcg`                  |
 
 - Order follows `CONTENT.md` exactly and is editorial, not a ranking. If fewer than four projects are published, preserve relative order and close the sequence without empty placeholders. Slugs are illustrative canonical slugs; implementation may derive them from project titles while keeping them stable and readable.
 - Only projects with complete verified required content are published. Unpublished projects do not appear in Selected Work, Index, Next-project links, or static params.
@@ -447,8 +447,9 @@ Projects form an asymmetric engineering case-study system. The homepage Selected
    - `Engineering decisions` — additional conditional section only when owner-verified content exists
    - `Outcomes` — additional conditional section only when owner-verified content exists; reverified usage figures appear at most as one mono ledger line, never counters/badges
    - `Improvements and future possibilities`
-   
+
    `PORTFOLIO_BRIEF.md` requires Overview, Technology stack, Functionality, Development challenges, and Improvements/future possibilities (plus GitHub repository link, with live demo only where verified). Engineering decisions and Outcomes are tracked in `CONTENT.md`; render them only when verified, never inferred. Lists use ruled ledger rows (1px `#E5E5E5` separators), not cards. Future possibilities are framed as possibilities, never commitments.
+
 6. **Closing block:** Repository action, optional verified live-demo action, a `Next project` spread with folio and verified title, and a return link to Selected Work (`← Selected Work` / `/#work`).
 7. **Shared footer.**
 
@@ -494,18 +495,18 @@ Blog routes are `/writing` (index) and `/writing/[slug]` (article). They exist o
 
 **Article typography and elements**
 
-| Element | Treatment |
-|---|---|
-| H2 section heading | Anybody 600, width 90, `clamp(1.875rem, 2.4vw, 2.25rem)` (30–36px), line-height 1.1, tracking −0.02em. |
-| H3 subsection | Public Sans 600, 20–22px, line-height 1.3. |
-| Body paragraph | Public Sans 400, 19px, line-height 1.7, max 68ch, spacing 1em–1.25em. |
-| Body links | Inherit text with 1px underline; hover thickens to 2px; external links add ↗ and accessible "opens in a new tab" text. |
-| Lists | Native list semantics with comfortable spacing; no decorative icons. |
-| Inline code | Geist Mono 400 at ~0.875em on `#F5F5F5` ground, zero radius. |
-| Code blocks | `#F5F5F5` ground, 1px `#E5E5E5` border, Geist Mono 14px / 1.65 line-height, zero radius, internal horizontal scrolling, no colored syntax theme; keyboard-focusable when scrollable with an accessible label. |
-| Figures/diagrams | May extend from columns 4–11; mono caption beneath; approved assets only; no decorative charts or invented data. |
-| Blockquotes | 2px `#111111` left rule, larger Public Sans text, no decorative quotation marks. |
-| Tables | Semantic table markup, hairline rules, mono tabular numerals; local horizontal scroll if needed on mobile. |
+| Element            | Treatment                                                                                                                                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H2 section heading | Anybody 600, width 90, `clamp(1.875rem, 2.4vw, 2.25rem)` (30–36px), line-height 1.1, tracking −0.02em.                                                                                                        |
+| H3 subsection      | Public Sans 600, 20–22px, line-height 1.3.                                                                                                                                                                    |
+| Body paragraph     | Public Sans 400, 19px, line-height 1.7, max 68ch, spacing 1em–1.25em.                                                                                                                                         |
+| Body links         | Inherit text with 1px underline; hover thickens to 2px; external links add ↗ and accessible "opens in a new tab" text.                                                                                        |
+| Lists              | Native list semantics with comfortable spacing; no decorative icons.                                                                                                                                          |
+| Inline code        | Geist Mono 400 at ~0.875em on `#F5F5F5` ground, zero radius.                                                                                                                                                  |
+| Code blocks        | `#F5F5F5` ground, 1px `#E5E5E5` border, Geist Mono 14px / 1.65 line-height, zero radius, internal horizontal scrolling, no colored syntax theme; keyboard-focusable when scrollable with an accessible label. |
+| Figures/diagrams   | May extend from columns 4–11; mono caption beneath; approved assets only; no decorative charts or invented data.                                                                                              |
+| Blockquotes        | 2px `#111111` left rule, larger Public Sans text, no decorative quotation marks.                                                                                                                              |
+| Tables             | Semantic table markup, hairline rules, mono tabular numerals; local horizontal scroll if needed on mobile.                                                                                                    |
 
 **Restrictions**
 
@@ -537,13 +538,13 @@ Motion is restrained, ink-only, and purposeful. The portfolio behaves like a wel
 
 ### Motion tokens
 
-| Token | Value | Application |
-|---|---|---|
-| `--duration-press` | `120ms` | Button/press feedback; active shifts 1px down. |
-| `--duration-ui` | `180ms` | Link underline draw/thicken, arrow shifts, nav state, Index overlay fade. |
-| `--duration-media` | `240ms` | Project cover image scale inside crop. |
-| `--duration-page` | `140ms` | Optional CSS-only page-content opacity fade; content is visible by default and never blocked. |
-| `--ease-editorial` | `cubic-bezier(0.2, 0, 0, 1)` | Natural ease-out across all motion; no overshoot, spring, or bounce. |
+| Token              | Value                        | Application                                                                                   |
+| ------------------ | ---------------------------- | --------------------------------------------------------------------------------------------- |
+| `--duration-press` | `120ms`                      | Button/press feedback; active shifts 1px down.                                                |
+| `--duration-ui`    | `180ms`                      | Link underline draw/thicken, arrow shifts, nav state, Index overlay fade.                     |
+| `--duration-media` | `240ms`                      | Project cover image scale inside crop.                                                        |
+| `--duration-page`  | `140ms`                      | Optional CSS-only page-content opacity fade; content is visible by default and never blocked. |
+| `--ease-editorial` | `cubic-bezier(0.2, 0, 0, 1)` | Natural ease-out across all motion; no overshoot, spring, or bounce.                          |
 
 ### Interaction conventions
 
@@ -571,14 +572,14 @@ Under `prefers-reduced-motion: reduce`, remove all transforms, fades, smooth scr
 
 The system is composed for six viewport bands, not merely scaled down from desktop. Reference widths for verification: 320, 360–430, 768, 834, 1024, 1280, 1440, and 1920px.
 
-| Band | Width | Grid and masthead | Composition behavior |
-|---|---|---|---|
-| Small mobile | 320–479px | 4 columns, 16px gutter, 20px side padding; masthead 56px with wordmark + Index only. | Single-column stack. Hero: name (no indent), designation, portrait at three-quarter width aligned right (4:5), intro, actions. Section labels move above content. Skills become five stacked ledger rows. Education quiet band compresses. Experience ledger stacks. Project covers follow title/description. Article meta becomes a compact line; code blocks scroll internally. |
-| Large mobile (`sm`) | 480–767px | Same 4-column rhythm; refined spacing/type scaling. | Same structure as small mobile with more generous line lengths within measures. Hero portrait stays three-quarter width; action cluster wraps cleanly. Full-width 16:10 project covers. |
-| Tablet (`md`) | 768–1023px | 8 columns, 20px gap, ~32px outer margin; masthead still wordmark + Index only. | Hero name columns 1–5, portrait columns 6–8; intro/actions below with comfortable measure. Section splits compress to 3/5 or stack. Project spreads become full-width plates with text below or a 5/3 split where type remains comfortable. Detail page section rail moves above the body as a compact list. |
-| Laptop (`lg`) | 1024–1279px | 12 columns, compact gutters/margins; full inline desktop nav appears. | Hero portrait widens to four columns (9–12), name spans eight. Section splits use full asymmetric grid. Project spreads use Layout A/B/C with tighter offsets and reduced display scale. Detail-page sticky rail is active. |
-| Desktop (`xl`) | 1280–1439px | 12 columns, 24px gap, max 1440px container. | Full asymmetric compositions: hero portrait columns 10–12, intro 1–6, actions 8–12; project spreads at full 7/5, 5/7 offset, and 6/6 scale. |
-| Wide desktop (`2xl`) | ≥1440px | Container caps at 1440px including padding. | Extra width becomes outer margin only. Never enlarge type, stretch grids, or add empty side columns. |
+| Band                 | Width       | Grid and masthead                                                                    | Composition behavior                                                                                                                                                                                                                                                                                                                                                              |
+| -------------------- | ----------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Small mobile         | 320–479px   | 4 columns, 16px gutter, 20px side padding; masthead 56px with wordmark + Index only. | Single-column stack. Hero: name (no indent), designation, portrait at three-quarter width aligned right (4:5), intro, actions. Section labels move above content. Skills become five stacked ledger rows. Education quiet band compresses. Experience ledger stacks. Project covers follow title/description. Article meta becomes a compact line; code blocks scroll internally. |
+| Large mobile (`sm`)  | 480–767px   | Same 4-column rhythm; refined spacing/type scaling.                                  | Same structure as small mobile with more generous line lengths within measures. Hero portrait stays three-quarter width; action cluster wraps cleanly. Full-width 16:10 project covers.                                                                                                                                                                                           |
+| Tablet (`md`)        | 768–1023px  | 8 columns, 20px gap, ~32px outer margin; masthead still wordmark + Index only.       | Hero name columns 1–5, portrait columns 6–8; intro/actions below with comfortable measure. Section splits compress to 3/5 or stack. Project spreads become full-width plates with text below or a 5/3 split where type remains comfortable. Detail page section rail moves above the body as a compact list.                                                                      |
+| Laptop (`lg`)        | 1024–1279px | 12 columns, compact gutters/margins; full inline desktop nav appears.                | Hero portrait widens to four columns (9–12), name spans eight. Section splits use full asymmetric grid. Project spreads use Layout A/B/C with tighter offsets and reduced display scale. Detail-page sticky rail is active.                                                                                                                                                       |
+| Desktop (`xl`)       | 1280–1439px | 12 columns, 24px gap, max 1440px container.                                          | Full asymmetric compositions: hero portrait columns 10–12, intro 1–6, actions 8–12; project spreads at full 7/5, 5/7 offset, and 6/6 scale.                                                                                                                                                                                                                                       |
+| Wide desktop (`2xl`) | ≥1440px     | Container caps at 1440px including padding.                                          | Extra width becomes outer margin only. Never enlarge type, stretch grids, or add empty side columns.                                                                                                                                                                                                                                                                              |
 
 ### Cross-band requirements
 
@@ -652,13 +653,13 @@ These are visual conventions for implementation, not a prescribed component libr
 
 ### Section headers and editorial labels
 
-| Element | Convention |
-|---|---|
-| Section opening | Full-width 1px `#111111` rule at the top of each content section; heavy sections 128–160px vertical padding, quiet Education band 72–96px. |
-| Folio label | `01 / Profile` through `10 / Contact` in Geist Mono 12px uppercase, 0.09em tracking, `#666666`; placed in the left rail or heading row consistently. |
-| Section heading | H2 using `--text-display` (Anybody 750, wdth 84); left-aligned; `text-wrap: balance`; never uppercase or italic. |
-| Optional deck | Public Sans lead or body-size copy in columns 9–12 or below heading; only approved copy; omit when absent. |
-| Label rails | Asymmetric 3/9 or 4/8 splits; labels never centered; consistent top alignment with content. |
+| Element         | Convention                                                                                                                                           |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Section opening | Full-width 1px `#111111` rule at the top of each content section; heavy sections 128–160px vertical padding, quiet Education band 72–96px.           |
+| Folio label     | `01 / Profile` through `10 / Contact` in Geist Mono 12px uppercase, 0.09em tracking, `#666666`; placed in the left rail or heading row consistently. |
+| Section heading | H2 using `--text-display` (Anybody 750, wdth 84); left-aligned; `text-wrap: balance`; never uppercase or italic.                                     |
+| Optional deck   | Public Sans lead or body-size copy in columns 9–12 or below heading; only approved copy; omit when absent.                                           |
+| Label rails     | Asymmetric 3/9 or 4/8 splits; labels never centered; consistent top alignment with content.                                                          |
 
 ### Ledger rows
 
@@ -670,12 +671,12 @@ These are visual conventions for implementation, not a prescribed component libr
 
 ### Buttons and links
 
-| Variant | Default | Hover | Active | Focus | Constraints |
-|---|---|---|---|---|---|
-| Primary button | `#111111` ground, `#FFFFFF` label, Public Sans 600 14px, 44–48px tall, ~20px horizontal padding, zero radius. | Ground `#333333`. | Shift 1px down; 120ms. | 2px `#111111` outline with 3px offset on white; white ring inside ink surfaces. | Solid `#111111` ground, no gradients/shadows; used for `View Résumé ↗`. |
-| Secondary button | White ground, 1px `#111111` border, ink label, same sizing. | Ground `#F5F5F5`. | Shift 1px down; 120ms. | Same visible focus ring. | Used for `Download PDF ↓`; no fill color beyond monochrome. |
-| Text/arrow link | Inline underlined text, 1px underline at ~4px offset; arrow `→` internal or `↗` external. | Underline thickens/draws to 2px; arrow shifts 3px; 180ms. | Immediate press state; no bounce. | Visible focus ring with offset. | Body links inherited ink; secondary nav links may use `#666666` at rest, `#111111` on hover/focus. |
-| Disabled | `#888888` label and `#E5E5E5` border or subtle ground, no pointer. | None. | None. | Not focusable. | Use only for genuine disabled controls; hidden/gated actions are preferred when content is unpublished. |
+| Variant          | Default                                                                                                       | Hover                                                     | Active                            | Focus                                                                           | Constraints                                                                                             |
+| ---------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Primary button   | `#111111` ground, `#FFFFFF` label, Public Sans 600 14px, 44–48px tall, ~20px horizontal padding, zero radius. | Ground `#333333`.                                         | Shift 1px down; 120ms.            | 2px `#111111` outline with 3px offset on white; white ring inside ink surfaces. | Solid `#111111` ground, no gradients/shadows; used for `View Résumé ↗`.                                 |
+| Secondary button | White ground, 1px `#111111` border, ink label, same sizing.                                                   | Ground `#F5F5F5`.                                         | Shift 1px down; 120ms.            | Same visible focus ring.                                                        | Used for `Download PDF ↓`; no fill color beyond monochrome.                                             |
+| Text/arrow link  | Inline underlined text, 1px underline at ~4px offset; arrow `→` internal or `↗` external.                     | Underline thickens/draws to 2px; arrow shifts 3px; 180ms. | Immediate press state; no bounce. | Visible focus ring with offset.                                                 | Body links inherited ink; secondary nav links may use `#666666` at rest, `#111111` on hover/focus.      |
+| Disabled         | `#888888` label and `#E5E5E5` border or subtle ground, no pointer.                                            | None.                                                     | None.                             | Not focusable.                                                                  | Use only for genuine disabled controls; hidden/gated actions are preferred when content is unpublished. |
 
 - Minimum 44×44px target area for all links and buttons, including text links in dense metadata.
 - No pill buttons, rounded rectangles, icon-only filled tiles, or color-only states.
@@ -715,12 +716,12 @@ These are visual conventions for implementation, not a prescribed component libr
 
 Content eligibility follows `CONTENT.md` status labels and `PORTFOLIO_BRIEF.md` accuracy rules. Status labels are internal editorial markers and never render in the public UI.
 
-| `CONTENT.md` label | Implementation and rendering rule |
-|---|---|
-| `VERIFIED` | Publishable as fact after required live link/asset checks. Use only exact verified wording. |
-| `DRAFT` | Never publish unless the owner approves it and `CONTENT.md` records that approval. Do not fill layout with unapproved draft copy. |
-| `OWNER INPUT REQUIRED` | Never infer, guess, or replace with generic filler. If the field is required, it blocks publication; if optional, omit it cleanly. |
-| `RESUME-REPORTED` | Not publishable as a current fact until independently reverified. Always paired with `VERIFY BEFORE PUBLISHING`. |
+| `CONTENT.md` label         | Implementation and rendering rule                                                                                                                                                                                        |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `VERIFIED`                 | Publishable as fact after required live link/asset checks. Use only exact verified wording.                                                                                                                              |
+| `DRAFT`                    | Never publish unless the owner approves it and `CONTENT.md` records that approval. Do not fill layout with unapproved draft copy.                                                                                        |
+| `OWNER INPUT REQUIRED`     | Never infer, guess, or replace with generic filler. If the field is required, it blocks publication; if optional, omit it cleanly.                                                                                       |
+| `RESUME-REPORTED`          | Not publishable as a current fact until independently reverified. Always paired with `VERIFY BEFORE PUBLISHING`.                                                                                                         |
 | `VERIFY BEFORE PUBLISHING` | Must be checked before release: external URLs, Marketplace identifiers, usage figures, package links, Node.js support claim, and other volatile facts. Record verification source/date in `CONTENT.md` before upgrading. |
 
 ### Mandatory publication gates
@@ -753,13 +754,13 @@ This is design-system direction for the existing scaffold, not an implementation
 
 ### Route plan
 
-| Route | Role | Implementation guidance |
-|---|---|---|
-| `/` | Homepage edition with the ten numbered sections and footer. | Static Server Component; content rendered from verified local records. |
-| `/work/[slug]` | Project case file for published projects. | Static params only from projects that pass publication gates; unknown/unpublished slugs call `notFound()`. |
-| `/writing` | Writing index for verified stories. | Only generated/linked when at least two verified stories exist; otherwise absent. |
-| `/writing/[slug]` | Verified story article. | Static params from verified stories; unknown/unpublished slugs return 404. |
-| Styled 404 | Editorial monochrome not-found page. | Oversized `404`, plain copy, links home and Index. |
+| Route             | Role                                                        | Implementation guidance                                                                                    |
+| ----------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `/`               | Homepage edition with the ten numbered sections and footer. | Static Server Component; content rendered from verified local records.                                     |
+| `/work/[slug]`    | Project case file for published projects.                   | Static params only from projects that pass publication gates; unknown/unpublished slugs call `notFound()`. |
+| `/writing`        | Writing index for verified stories.                         | Only generated/linked when at least two verified stories exist; otherwise absent.                          |
+| `/writing/[slug]` | Verified story article.                                     | Static params from verified stories; unknown/unpublished slugs return 404.                                 |
+| Styled 404        | Editorial monochrome not-found page.                        | Oversized `404`, plain copy, links home and Index.                                                         |
 
 - Add only the routes required by scope. No separate `/work` archive (homepage Selected Work is the listing), no contact form endpoint, no API routes, no CMS routes.
 - Generate page metadata per route from verified content only. `sitemap` and `robots` include only published routes; do not advertise gated or unpublished pages.
@@ -823,4 +824,3 @@ Before considering implementation complete:
 ## Governing Note
 
 Where this document and a future implementation differ, update the implementation to this design system or update this document first with explicit rationale. Never relax monochrome, typography, accessibility, responsive, or publication gates silently. Never use design pressure to justify inventing content.
-

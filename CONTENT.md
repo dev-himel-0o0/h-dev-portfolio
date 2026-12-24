@@ -16,15 +16,15 @@ This document is the central record for personal, professional, project, blog, a
 
 ## 1. Professional Identity
 
-| Field | Value | Status |
-|---|---|---|
-| Name | Shahadat Himel | `VERIFIED` |
-| Designation | Full-Stack Software Engineer | `VERIFIED` |
-| Location | Bangladesh | `VERIFIED` |
-| Email | dev.himel.0@gmail.com | `VERIFIED` |
-| GitHub | https://github.com/dev-himel-0o0 | `VERIFIED`; link check: `VERIFY BEFORE PUBLISHING` |
-| LinkedIn | https://www.linkedin.com/in/dev-himel | `VERIFIED`; link check: `VERIFY BEFORE PUBLISHING` |
-| Professional experience | 4+ years, as stated in the supplied résumé | `VERIFIED` |
+| Field                   | Value                                      | Status                                             |
+| ----------------------- | ------------------------------------------ | -------------------------------------------------- |
+| Name                    | Shahadat Himel                             | `VERIFIED`                                         |
+| Designation             | Full-Stack Software Engineer               | `VERIFIED`                                         |
+| Location                | Bangladesh                                 | `VERIFIED`                                         |
+| Email                   | dev.himel.0@gmail.com                      | `VERIFIED`                                         |
+| GitHub                  | https://github.com/dev-himel-0o0           | `VERIFIED`; link check: `VERIFY BEFORE PUBLISHING` |
+| LinkedIn                | https://www.linkedin.com/in/dev-himel      | `VERIFIED`; link check: `VERIFY BEFORE PUBLISHING` |
+| Professional experience | 4+ years, as stated in the supplied résumé | `VERIFIED`                                         |
 
 ### Proposed hero introduction — `DRAFT`
 
@@ -38,11 +38,11 @@ Owner approval required before publication.
 
 > Full-Stack Software Engineer with 4+ years of professional experience building customer-facing web products and internal enterprise platforms. Has contributed to Cartup at TechnoNext and builds developer tools and open-source projects. The supplied résumé reports 159,000+ combined VS Code Marketplace installs and 993 npm downloads for the TypeScript CLI.
 
-| Metric | Status |
-|---|---|
-| 4+ years of professional experience | `VERIFIED` — stated in the supplied résumé |
+| Metric                                         | Status                                        |
+| ---------------------------------------------- | --------------------------------------------- |
+| 4+ years of professional experience            | `VERIFIED` — stated in the supplied résumé    |
 | 159,000+ combined VS Code Marketplace installs | `RESUME-REPORTED`; `VERIFY BEFORE PUBLISHING` |
-| 993 npm downloads for the TypeScript CLI | `RESUME-REPORTED`; `VERIFY BEFORE PUBLISHING` |
+| 993 npm downloads for the TypeScript CLI       | `RESUME-REPORTED`; `VERIFY BEFORE PUBLISHING` |
 
 - Do not present either usage figure as a current live count until reverified.
 - Record the verification source and date when confirmed; only then may the figures be treated as `VERIFIED`.
@@ -51,13 +51,13 @@ Owner approval required before publication.
 
 **Status:** `VERIFIED` for the categories and entries below. No proficiency levels, percentages, or years-by-skill may be added.
 
-| Category | Skills |
-|---|---|
-| Frontend | TypeScript, JavaScript, React, Next.js, Angular, Redux Toolkit, Tailwind CSS, React Native (Expo) |
-| Backend & APIs | Node.js, Express.js, NestJS, REST APIs, GraphQL, OpenAPI |
-| Databases | PostgreSQL, Neon, Prisma ORM, MongoDB, Mongoose, Redis |
-| Engineering | Zod, runtime validation, modular architecture, state management, transactional integrity, database indexing, query optimization, Core Web Vitals |
-| AI & Platform | LLM workflows, agent orchestration, RAG, tool calling, MCP, Docker, GitHub Actions, AWS, Linux |
+| Category       | Skills                                                                                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Frontend       | TypeScript, JavaScript, React, Next.js, Angular, Redux Toolkit, Tailwind CSS, React Native (Expo)                                                |
+| Backend & APIs | Node.js, Express.js, NestJS, REST APIs, GraphQL, OpenAPI                                                                                         |
+| Databases      | PostgreSQL, Neon, Prisma ORM, MongoDB, Mongoose, Redis                                                                                           |
+| Engineering    | Zod, runtime validation, modular architecture, state management, transactional integrity, database indexing, query optimization, Core Web Vitals |
+| AI & Platform  | LLM workflows, agent orchestration, RAG, tool calling, MCP, Docker, GitHub Actions, AWS, Linux                                                   |
 
 ## 4. Professional Experience
 
@@ -198,20 +198,20 @@ All four projects are in scope. Minimum release floor is two complete projects; 
 
 The matrix records what exists for each project. Missing fields must not be filled by inference.
 
-| Field | OpenCode Efficient Agent | Remove Console Log | Web Dev Extension Pack | dev-xcg |
-|---|---|---|---|---|
-| **Title** | `VERIFIED` (§7.1) | `VERIFIED` (§7.2) | `VERIFIED` (§7.3) | `VERIFIED` (§7.4) |
-| **Short description** | `VERIFIED` (§7.1) | `VERIFIED` (§7.2) | `VERIFIED` (§7.3) | `VERIFIED` (§7.4) |
-| **Detailed overview** | `DRAFT` (§7.1) | `DRAFT` (§7.2) | `DRAFT` (§7.3) | `DRAFT` (§7.4) |
-| **Technology stack** | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | Pack format and no runtime code or npm dependencies in the pack itself: `VERIFIED`. Extension list: `OWNER INPUT REQUIRED` if displayed. | TypeScript CLI and Express.js: `VERIFIED`. Node.js 20+: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other dependencies: `OWNER INPUT REQUIRED`. |
-| **Confirmed functionality** | `VERIFIED` (§7.1) | `VERIFIED` (§7.2) | `VERIFIED` (§7.3) | `VERIFIED` (§7.4), except the Node.js claim flagged in §7.4 |
-| **Actual development challenges** | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` |
-| **Engineering decisions** | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` |
-| **Outcomes** | `OWNER INPUT REQUIRED` — none supplied | 69,000+ installs: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`. | 89,000+ installs: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`. | 993 downloads: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`. |
-| **Potential future improvements** | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` |
-| **GitHub link** | Supplied — `VERIFY BEFORE PUBLISHING` | Supplied — `VERIFY BEFORE PUBLISHING` | Supplied — `VERIFY BEFORE PUBLISHING` | Supplied — `VERIFY BEFORE PUBLISHING` |
-| **Live demo or official distribution** | GitHub and npm package supplied (`VERIFY BEFORE PUBLISHING`). Live demo availability: `OWNER INPUT REQUIRED`. | Official VS Code Marketplace listing not yet recorded: `VERIFY BEFORE PUBLISHING`; verify the extension identifier from the package manifest first. Live demo status: `OWNER INPUT REQUIRED` if applicable. | Official VS Code Marketplace listing not yet recorded: `VERIFY BEFORE PUBLISHING`; verify the extension identifier from the extension manifest first. Live demo status: `OWNER INPUT REQUIRED` if applicable. | GitHub and npm package supplied (`VERIFY BEFORE PUBLISHING`). Live demo availability: `OWNER INPUT REQUIRED`. |
-| **Screenshot / asset availability** | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` | `OWNER INPUT REQUIRED` |
+| Field                                  | OpenCode Efficient Agent                                                                                      | Remove Console Log                                                                                                                                                                                          | Web Dev Extension Pack                                                                                                                                                                                        | dev-xcg                                                                                                                                            |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Title**                              | `VERIFIED` (§7.1)                                                                                             | `VERIFIED` (§7.2)                                                                                                                                                                                           | `VERIFIED` (§7.3)                                                                                                                                                                                             | `VERIFIED` (§7.4)                                                                                                                                  |
+| **Short description**                  | `VERIFIED` (§7.1)                                                                                             | `VERIFIED` (§7.2)                                                                                                                                                                                           | `VERIFIED` (§7.3)                                                                                                                                                                                             | `VERIFIED` (§7.4)                                                                                                                                  |
+| **Detailed overview**                  | `DRAFT` (§7.1)                                                                                                | `DRAFT` (§7.2)                                                                                                                                                                                              | `DRAFT` (§7.3)                                                                                                                                                                                                | `DRAFT` (§7.4)                                                                                                                                     |
+| **Technology stack**                   | `OWNER INPUT REQUIRED`                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                                                                                      | Pack format and no runtime code or npm dependencies in the pack itself: `VERIFIED`. Extension list: `OWNER INPUT REQUIRED` if displayed.                                                                      | TypeScript CLI and Express.js: `VERIFIED`. Node.js 20+: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other dependencies: `OWNER INPUT REQUIRED`. |
+| **Confirmed functionality**            | `VERIFIED` (§7.1)                                                                                             | `VERIFIED` (§7.2)                                                                                                                                                                                           | `VERIFIED` (§7.3)                                                                                                                                                                                             | `VERIFIED` (§7.4), except the Node.js claim flagged in §7.4                                                                                        |
+| **Actual development challenges**      | `OWNER INPUT REQUIRED`                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                                                                                      | `OWNER INPUT REQUIRED`                                                                                                                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                             |
+| **Engineering decisions**              | `OWNER INPUT REQUIRED`                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                                                                                      | `OWNER INPUT REQUIRED`                                                                                                                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                             |
+| **Outcomes**                           | `OWNER INPUT REQUIRED` — none supplied                                                                        | 69,000+ installs: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`.                                                                                                    | 89,000+ installs: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`.                                                                                                      | 993 downloads: `RESUME-REPORTED`, `VERIFY BEFORE PUBLISHING`. Other outcomes: `OWNER INPUT REQUIRED`.                                              |
+| **Potential future improvements**      | `OWNER INPUT REQUIRED`                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                                                                                      | `OWNER INPUT REQUIRED`                                                                                                                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                             |
+| **GitHub link**                        | Supplied — `VERIFY BEFORE PUBLISHING`                                                                         | Supplied — `VERIFY BEFORE PUBLISHING`                                                                                                                                                                       | Supplied — `VERIFY BEFORE PUBLISHING`                                                                                                                                                                         | Supplied — `VERIFY BEFORE PUBLISHING`                                                                                                              |
+| **Live demo or official distribution** | GitHub and npm package supplied (`VERIFY BEFORE PUBLISHING`). Live demo availability: `OWNER INPUT REQUIRED`. | Official VS Code Marketplace listing not yet recorded: `VERIFY BEFORE PUBLISHING`; verify the extension identifier from the package manifest first. Live demo status: `OWNER INPUT REQUIRED` if applicable. | Official VS Code Marketplace listing not yet recorded: `VERIFY BEFORE PUBLISHING`; verify the extension identifier from the extension manifest first. Live demo status: `OWNER INPUT REQUIRED` if applicable. | GitHub and npm package supplied (`VERIFY BEFORE PUBLISHING`). Live demo availability: `OWNER INPUT REQUIRED`.                                      |
+| **Screenshot / asset availability**    | `OWNER INPUT REQUIRED`                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                                                                                      | `OWNER INPUT REQUIRED`                                                                                                                                                                                        | `OWNER INPUT REQUIRED`                                                                                                                             |
 
 Rules for these fields:
 
@@ -296,14 +296,14 @@ These are proposed story records, not verified personal narratives. All titles, 
 
 **Status:** The themes below are `DRAFT` proposals derived from the confirmed Engineering Focus and project facts. The final first-person statement is `DRAFT` and requires owner approval.
 
-| Theme | Proposed content angle | Status |
-|---|---|---|
-| Maintainability | Software structure and production delivery should remain understandable and changeable over time. | `DRAFT` |
-| Modular architecture | Clear service boundaries make systems easier to evolve and reason about. | `DRAFT` |
-| Type safety and runtime validation | Static types plus runtime validation with Zod, backed by explicit API contracts and OpenAPI. | `DRAFT` |
-| Developer experience | Tooling should reduce friction in everyday engineering work, as reflected in the developer-tool projects. | `DRAFT` |
-| Practical automation | Automation should address concrete engineering tasks, such as console-call cleanup, CRUD scaffolding, and model selection. | `DRAFT` |
-| Thoughtful AI integration | Explore practical AI workflows with structured LLM outputs, RAG, tool calling, MCP, and streaming interfaces. | `DRAFT` |
+| Theme                              | Proposed content angle                                                                                                     | Status  |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Maintainability                    | Software structure and production delivery should remain understandable and changeable over time.                          | `DRAFT` |
+| Modular architecture               | Clear service boundaries make systems easier to evolve and reason about.                                                   | `DRAFT` |
+| Type safety and runtime validation | Static types plus runtime validation with Zod, backed by explicit API contracts and OpenAPI.                               | `DRAFT` |
+| Developer experience               | Tooling should reduce friction in everyday engineering work, as reflected in the developer-tool projects.                  | `DRAFT` |
+| Practical automation               | Automation should address concrete engineering tasks, such as console-call cleanup, CRUD scaffolding, and model selection. | `DRAFT` |
+| Thoughtful AI integration          | Explore practical AI workflows with structured LLM outputs, RAG, tool calling, MCP, and streaming interfaces.              | `DRAFT` |
 
 ### Proposed first-person statement — `DRAFT`
 
@@ -315,36 +315,36 @@ Do not add personal anecdotes, beliefs, or commitments beyond what the owner app
 
 ### Contact channels
 
-| Channel | Value / requirement | Status |
-|---|---|---|
-| Email | dev.himel.0@gmail.com | `VERIFIED` |
-| GitHub | https://github.com/dev-himel-0o0 | `VERIFIED`; live link check `VERIFY BEFORE PUBLISHING` |
+| Channel  | Value / requirement                   | Status                                                 |
+| -------- | ------------------------------------- | ------------------------------------------------------ |
+| Email    | dev.himel.0@gmail.com                 | `VERIFIED`                                             |
+| GitHub   | https://github.com/dev-himel-0o0      | `VERIFIED`; live link check `VERIFY BEFORE PUBLISHING` |
 | LinkedIn | https://www.linkedin.com/in/dev-himel | `VERIFIED`; live link check `VERIFY BEFORE PUBLISHING` |
-| Phone | Not supplied | `OWNER INPUT REQUIRED` — do not publish |
-| WhatsApp | Not supplied | `OWNER INPUT REQUIRED` — do not publish |
+| Phone    | Not supplied                          | `OWNER INPUT REQUIRED` — do not publish                |
+| WhatsApp | Not supplied                          | `OWNER INPUT REQUIRED` — do not publish                |
 
 ### Media assets
 
 None of the assets below is currently copied into the repository. Prepared files still require integration and a recorded path.
 
-| Asset | Current state | Required action | Status |
-|---|---|---|---|
-| Résumé PDF | Prepared in the conversation; not copied into the repository; path not recorded. | Copy the final PDF into the project, record its path, and use the same verified file for view and download. | Pending integration — `OWNER INPUT REQUIRED` for final file and path |
+| Asset                 | Current state                                                                    | Required action                                                                                                    | Status                                                                    |
+| --------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------- |
+| Résumé PDF            | Prepared in the conversation; not copied into the repository; path not recorded. | Copy the final PDF into the project, record its path, and use the same verified file for view and download.        | Pending integration — `OWNER INPUT REQUIRED` for final file and path      |
 | Professional portrait | Prepared in the conversation; not copied into the repository; path not recorded. | Select and copy the approved monochrome portrait into the project, record its path, and provide accurate alt text. | Pending integration — `OWNER INPUT REQUIRED` for final selection and path |
-| Video résumé | Not recorded. | Record, approve, and integrate a video under two minutes with playback controls. | `OWNER INPUT REQUIRED` |
-| Project screenshots | Not supplied for any project. | Provide and approve screenshots if they are to be displayed. | `OWNER INPUT REQUIRED` |
+| Video résumé          | Not recorded.                                                                    | Record, approve, and integrate a video under two minutes with playback controls.                                   | `OWNER INPUT REQUIRED`                                                    |
+| Project screenshots   | Not supplied for any project.                                                    | Provide and approve screenshots if they are to be displayed.                                                       | `OWNER INPUT REQUIRED`                                                    |
 
 - Do not create a download, image, or video reference until the actual asset exists at a recorded path in the project.
 - Phone and WhatsApp are not public contact channels. Publish them only after explicit owner input and approval.
 
 ## 13. Content Status Convention
 
-| Label | Meaning |
-|---|---|
-| `VERIFIED` | Supported by the supplied résumé, repository, or owner-confirmed material. |
-| `RESUME-REPORTED` | A figure or achievement stated in the résumé that needs current verification. |
-| `DRAFT` | Proposed copy awaiting owner approval. |
-| `OWNER INPUT REQUIRED` | Personal information or experience not yet supplied. |
+| Label                      | Meaning                                                                                          |
+| -------------------------- | ------------------------------------------------------------------------------------------------ |
+| `VERIFIED`                 | Supported by the supplied résumé, repository, or owner-confirmed material.                       |
+| `RESUME-REPORTED`          | A figure or achievement stated in the résumé that needs current verification.                    |
+| `DRAFT`                    | Proposed copy awaiting owner approval.                                                           |
+| `OWNER INPUT REQUIRED`     | Personal information or experience not yet supplied.                                             |
 | `VERIFY BEFORE PUBLISHING` | Information that may change, including package counts, Marketplace installs, and external links. |
 
 Usage rules:

@@ -23,17 +23,17 @@ The experience follows one editorial idea: a carefully set engineering folio, no
 
 ## 02 / Design direction
 
-| Aspect | Direction |
-|---|---|
-| **Ground** | Pure white `#FFFFFF` with a strict monochrome ink system |
-| **Display** | Anybody Variable |
-| **Body & UI** | Public Sans Variable |
-| **Metadata & code** | Geist Mono |
-| **Grid** | 12 columns desktop, 8 tablet, 4 mobile; asymmetric compositions and ruled ledgers |
-| **Geometry** | Zero border radius, hairline rules, no shadows, gradients, glass, or dark mode |
-| **Motion** | Restrained 120–240ms ink-only feedback; reduced-motion respected |
-| **Accessibility** | WCAG 2.2 AA target, keyboard-first navigation, visible focus, semantic structure |
-| **Content rule** | Verified material only; drafts and missing assets stay unpublished |
+| Aspect              | Direction                                                                         |
+| ------------------- | --------------------------------------------------------------------------------- |
+| **Ground**          | Pure white `#FFFFFF` with a strict monochrome ink system                          |
+| **Display**         | Anybody Variable                                                                  |
+| **Body & UI**       | Public Sans Variable                                                              |
+| **Metadata & code** | Geist Mono                                                                        |
+| **Grid**            | 12 columns desktop, 8 tablet, 4 mobile; asymmetric compositions and ruled ledgers |
+| **Geometry**        | Zero border radius, hairline rules, no shadows, gradients, glass, or dark mode    |
+| **Motion**          | Restrained 120–240ms ink-only feedback; reduced-motion respected                  |
+| **Accessibility**   | WCAG 2.2 AA target, keyboard-first navigation, visible focus, semantic structure  |
+| **Content rule**    | Verified material only; drafts and missing assets stay unpublished                |
 
 The full visual, responsive, interaction, and accessibility specification lives in [`DESIGN.md`](./DESIGN.md).
 
@@ -49,14 +49,14 @@ Writing and Video Résumé remain gated until real verified content and assets e
 
 ## 04 / Stack
 
-| Layer | Choice |
-|---|---|
-| Framework | [Next.js 16.5.3](https://nextjs.org) App Router (`src/app`) |
-| UI runtime | React 19.3.1 with React Compiler enabled |
-| Language | TypeScript (strict) |
-| Styling | Tailwind CSS v4 via `@tailwindcss/turbopack` and CSS custom properties |
-| Linting | ESLint 10 with `eslint-config-next` |
-| Deployment target | [Vercel](https://vercel.com) |
+| Layer             | Choice                                                                 |
+| ----------------- | ---------------------------------------------------------------------- |
+| Framework         | [Next.js 16.5.3](https://nextjs.org) App Router (`src/app`)            |
+| UI runtime        | React 19.3.1 with React Compiler enabled                               |
+| Language          | TypeScript (strict)                                                    |
+| Styling           | Tailwind CSS v4 via `@tailwindcss/turbopack` and CSS custom properties |
+| Linting           | ESLint 10 with `eslint-config-next`                                    |
+| Deployment target | [Vercel](https://vercel.com)                                           |
 
 `next.config.ts` enables Cache Components, Partial Prefetching, and the React Compiler. Consult the bundled Next.js docs under `node_modules/next/dist/docs/` before changing routing, data, or rendering behavior.
 
@@ -71,34 +71,34 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-| Command | Purpose |
-|---|---|
-| `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
-| `npm run start` | Serve the production build |
-| `npm run lint` | Lint the repository with ESLint |
+| Command                                | Purpose                                                      |
+| -------------------------------------- | ------------------------------------------------------------ |
+| `npm run dev`                          | Start the development server                                 |
+| `npm run build`                        | Create a production build                                    |
+| `npm run start`                        | Serve the production build                                   |
+| `npm run lint`                         | Lint the repository with ESLint                              |
 | `npx tsc --noEmit --incremental false` | Run a standalone TypeScript check without writing build info |
 
 ## 06 / Repository map
 
-| Path | Role |
-|---|---|
-| `src/app/` | App Router pages, layout, and global styles (currently the starter scaffold) |
-| [`PRODUCT.md`](./PRODUCT.md) | Product identity, audience, visual commitments, and principles |
-| [`PORTFOLIO_BRIEF.md`](./PORTFOLIO_BRIEF.md) | Scope, functional requirements FR-01–FR-16, and acceptance criteria |
-| [`CONTENT.md`](./CONTENT.md) | Verified content source of truth, status labels, and publication gates |
-| [`DESIGN.md`](./DESIGN.md) | Canonical Engineering Folio design system and implementation guidance |
-| [`AGENTS.md`](./AGENTS.md) | Working instructions for coding agents |
+| Path                                         | Role                                                                         |
+| -------------------------------------------- | ---------------------------------------------------------------------------- |
+| `src/app/`                                   | App Router pages, layout, and global styles (currently the starter scaffold) |
+| [`PRODUCT.md`](./PRODUCT.md)                 | Product identity, audience, visual commitments, and principles               |
+| [`PORTFOLIO_BRIEF.md`](./PORTFOLIO_BRIEF.md) | Scope, functional requirements FR-01–FR-16, and acceptance criteria          |
+| [`CONTENT.md`](./CONTENT.md)                 | Verified content source of truth, status labels, and publication gates       |
+| [`DESIGN.md`](./DESIGN.md)                   | Canonical Engineering Folio design system and implementation guidance        |
+| [`AGENTS.md`](./AGENTS.md)                   | Working instructions for coding agents                                       |
 
 ## 07 / Build status
 
-| Folio | Workstream | Status |
-|---|---|---|
-| `01` | Product, scope, and content model | Documented — owner inputs pending for verified content and media |
-| `02` | Engineering Folio design system | Documented |
-| `03` | Repository tooling and housekeeping | Complete |
-| `04` | Portfolio interface and routes | Scaffold — implementation next |
-| `05` | Production build on Vercel | Pending |
+| Folio | Workstream                          | Status                                                           |
+| ----- | ----------------------------------- | ---------------------------------------------------------------- |
+| `01`  | Product, scope, and content model   | Documented — owner inputs pending for verified content and media |
+| `02`  | Engineering Folio design system     | Documented                                                       |
+| `03`  | Repository tooling and housekeeping | Complete                                                         |
+| `04`  | Portfolio interface and routes      | Scaffold — implementation next                                   |
+| `05`  | Production build on Vercel          | Pending                                                          |
 
 ### Guardrails
 
